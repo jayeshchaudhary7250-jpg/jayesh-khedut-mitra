@@ -1,69 +1,100 @@
 <!DOCTYPE html>
 <html lang="gu">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#174c35">
-<meta name="description" content="Jayesh Khedut Mitra — ખેડૂતો માટે ખેતી, ટેકનોલોજી અને સરકારી યોજનાઓની સરળ માહિતી.">
-<title>Jayesh Khedut Mitra | Agriculture Creator</title>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#102f22">
+<meta name="description" content="Jayesh Khedut Mitra — આપણો હેતુ ખેડૂતોને કંઈક નવી માહિતી આપવી અને ખેતીને business બનાવવાનો.">
+<title>Jayesh Khedut Mitra | Future Agriculturist</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
-:root{--green:#174c35;--green2:#28734d;--lime:#d8edc8;--ink:#17251d;--muted:#64736a;--paper:#f7faf5;--white:#fff;--line:#e4ebe3}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,"Noto Sans Gujarati",sans-serif;background:var(--paper);color:var(--ink);line-height:1.65}
-a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
-header{position:sticky;top:0;z-index:10;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:11px;font-weight:850;letter-spacing:.2px;color:var(--green)}.mark{width:42px;height:42px;border-radius:14px;background:var(--green);color:#fff;display:grid;place-items:center;font-size:21px}.navlinks{display:flex;gap:25px;font-size:14px;color:#405247}.navlinks a:hover{color:var(--green2)}.menu{display:none;border:0;background:var(--lime);padding:9px 12px;border-radius:10px;color:var(--green);font-size:20px}
-.hero{padding:82px 0 72px;background:radial-gradient(circle at 85% 18%,#e1f1d8 0,transparent 28%),linear-gradient(135deg,#fff 0%,#f3f8ef 100%);overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:50px}.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:7px 13px;border-radius:30px;background:#e8f3e2;color:var(--green);font-weight:750;font-size:12px;letter-spacing:1.2px;text-transform:uppercase}.eyebrow:before{content:"";width:7px;height:7px;border-radius:50%;background:#4d9b5c}
-h1{font-size:clamp(40px,6vw,68px);line-height:1.08;letter-spacing:-2px;margin:20px 0 14px;color:var(--green)}h1 span{color:#8aa96f}.lead{font-size:18px;color:var(--muted);max-width:610px;margin:0 0 27px}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 21px;border-radius:12px;font-weight:750;font-size:14px;transition:.2s}.btn:hover{transform:translateY(-2px)}.primary{background:var(--green);color:white;box-shadow:0 8px 20px #174c3526}.secondary{background:white;border:1px solid var(--line);color:var(--green)}
-.hero-card{background:white;border:1px solid var(--line);border-radius:28px;padding:28px;box-shadow:0 22px 60px #193b2410;position:relative}.hero-art{height:265px;border-radius:20px;background:linear-gradient(145deg,#e7f3df,#c8dfbd);display:grid;place-items:center;position:relative;overflow:hidden}.sun{position:absolute;width:130px;height:130px;border-radius:50%;background:#fff8c9;right:32px;top:25px;opacity:.9}.field{position:absolute;bottom:-55px;width:130%;height:190px;border-radius:50% 50% 0 0;background:#7ca66b;transform:rotate(-8deg)}.field:after{content:"";position:absolute;inset:30px 0 0;background:repeating-linear-gradient(170deg,transparent 0 20px,#d8e8c7 21px 24px)}.plant{z-index:2;font-size:100px;filter:drop-shadow(0 10px 4px #385b3240)}.hero-card h3{margin:20px 0 2px;color:var(--green);font-size:20px}.hero-card p{margin:0;color:var(--muted);font-size:14px}
-section{padding:76px 0}.section-head{text-align:center;max-width:680px;margin:0 auto 38px}.kicker{font-size:12px;font-weight:850;letter-spacing:1.6px;color:var(--green2);text-transform:uppercase}.section-head h2{font-size:clamp(28px,4vw,40px);line-height:1.2;color:var(--green);margin:9px 0}.section-head p{color:var(--muted);margin:0}
-.about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;align-items:center}.about-visual{min-height:300px;border-radius:25px;background:linear-gradient(145deg,#e3f0dc,#f8fbf5);display:grid;place-items:center;font-size:100px;border:1px solid var(--line)}.about-copy h3{font-size:26px;color:var(--green);margin:0 0 12px}.about-copy p{color:var(--muted)}.pill-row{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}.pill{background:#eaf3e5;color:var(--green);border-radius:30px;padding:7px 12px;font-size:12px;font-weight:700}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.info-card{padding:24px;border:1px solid var(--line);border-radius:19px;background:white}.info-icon{width:45px;height:45px;border-radius:13px;background:#eaf3e5;display:grid;place-items:center;font-size:22px}.info-card h3{color:var(--green);margin:15px 0 5px;font-size:18px}.info-card p{color:var(--muted);font-size:14px;margin:0}
-.social{background:#eff5ec}.social-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.social-card{background:white;border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;align-items:center;gap:13px;transition:.2s}.social-card:hover{transform:translateY(-4px);box-shadow:0 12px 25px #1b4b2b12;border-color:#b7d2ad}.social-icon{width:44px;height:44px;flex:none;border-radius:14px;background:#eaf3e5;color:var(--green);display:grid;place-items:center;font-weight:900;font-size:18px}.social-card strong{display:block;color:var(--green);font-size:15px}.social-card small{color:var(--muted);font-size:12px}
-.contact-box{background:var(--green);color:white;border-radius:26px;padding:42px;display:flex;align-items:center;justify-content:space-between;gap:25px}.contact-box h2{font-size:32px;line-height:1.2;margin:0 0 8px}.contact-box p{color:#d5e5d9;margin:0}.contact-box .btn{background:white;color:var(--green);white-space:nowrap}
-footer{padding:28px 0;color:var(--muted);font-size:13px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:22px}
-@media(max-width:800px){.hero-grid,.about-grid{grid-template-columns:1fr}.hero{padding:55px 0}.hero-card{max-width:480px;margin:auto}.cards{grid-template-columns:1fr 1fr}.social-grid{grid-template-columns:1fr 1fr}.navlinks{display:none;position:absolute;top:72px;left:0;right:0;background:white;padding:18px 5%;border-bottom:1px solid var(--line);flex-direction:column;gap:14px}.navlinks.open{display:flex}.menu{display:block}.contact-box{padding:30px;align-items:flex-start;flex-direction:column}}
-@media(max-width:520px){.cards,.social-grid{grid-template-columns:1fr}.hero-card{padding:17px}.hero-art{height:210px}.contact-box h2{font-size:26px}section{padding:58px 0}.lead{font-size:16px}}
+@font-face{font-family:EpicGujarati;src:url("Gujarati-Bold-Epictrick.ttf") format("truetype");font-weight:700;font-display:swap}
+:root{--forest:#102f22;--green:#1e5638;--leaf:#91b86d;--lime:#cde3b9;--cream:#f5f8f1;--ink:#14251b;--muted:#65766a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:EpicGujarati,"Noto Sans Gujarati",sans-serif}
+a{text-decoration:none;color:inherit}.wrap{width:min(1200px,92%);margin:auto}
+header{position:absolute;z-index:9;top:0;left:0;width:100%;border-bottom:1px solid #ffffff36;background:linear-gradient(180deg,#071b12a8,#071b1240);backdrop-filter:blur(12px)}
+.nav{height:86px;display:flex;align-items:center;justify-content:space-between;gap:22px}
+.brand{display:flex;align-items:center;gap:13px;color:#fff;font:800 17px Outfit,sans-serif;letter-spacing:1px}
+.brand img{width:58px;height:58px;border-radius:50%;object-fit:cover;border:2px solid #d9b85a;box-shadow:0 4px 18px #0005}
+.navlinks{display:flex;align-items:center;gap:28px;color:#f5f8f1;font:600 13px Outfit,sans-serif;letter-spacing:.5px}
+.navlinks a:hover{color:#d6e8b9}.navbtn{padding:12px 19px;border-radius:999px;background:#d9b85a;color:#14251b!important;font-weight:800}
+.hero{min-height:790px;position:relative;display:flex;align-items:center;overflow:hidden;background:#183c29}
+.hero-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 53%;filter:saturate(1.06)}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,24,15,.91) 0%,rgba(8,36,22,.78) 43%,rgba(9,39,24,.20) 100%),linear-gradient(0deg,rgba(5,20,12,.42),transparent 45%)}
+.hero-content{position:relative;z-index:2;padding:155px 0 90px;color:#fff;max-width:760px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;border:1px solid #d8e7c47a;background:#ffffff12;border-radius:999px;padding:9px 16px;color:#e2efcf;font:700 12px Outfit,sans-serif;letter-spacing:2.2px}
+.eyebrow:before{content:"";width:8px;height:8px;border-radius:50%;background:#d9b85a;box-shadow:0 0 0 5px #d9b85a28}
+h1{font:900 clamp(48px,7vw,88px)/.94 Outfit,sans-serif;letter-spacing:-3px;margin:26px 0 20px;text-transform:uppercase;text-shadow:0 5px 30px #0005}
+h1 span{display:block;color:#d9b85a;font-size:.62em;letter-spacing:1px;margin-top:13px}
+.mission{font-size:clamp(23px,2.8vw,34px);line-height:1.6;max-width:730px;margin:24px 0 13px;color:#fff}
+.mission strong{color:#e2c66c;font-weight:700}
+.subline{font:600 13px Outfit,sans-serif;letter-spacing:2px;color:#d4e4cf;margin:18px 0 30px}
+.actions{display:flex;gap:13px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:15px 23px;border-radius:10px;font:800 13px Outfit,sans-serif;letter-spacing:.6px;transition:.2s}
+.btn:hover{transform:translateY(-3px)}.btn-gold{background:#d9b85a;color:#17271b;box-shadow:0 12px 28px #0003}.btn-glass{border:1px solid #ffffff8c;color:#fff;background:#ffffff12;backdrop-filter:blur(8px)}
+.hero-stamp{position:absolute;z-index:2;right:5%;bottom:42px;color:#fff;font:700 11px Outfit,sans-serif;letter-spacing:2px;writing-mode:vertical-rl;text-transform:uppercase}
+.stats{position:relative;z-index:3;margin-top:-1px;background:#102f22;color:#fff;padding:34px 0}
+.stats-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#ffffff25;border:1px solid #ffffff20;border-radius:17px;overflow:hidden}
+.stat{background:#102f22;padding:22px;text-align:center}.stat .number{font:900 clamp(34px,4vw,48px)/1 Outfit,sans-serif;color:#e0c36a}.stat .label{font:700 12px Outfit,sans-serif;letter-spacing:1.5px;color:#d5e2d3;margin-top:9px}
+.section{padding:90px 0}.mission-section{background:#f7f9f3}
+.section-kicker{text-align:center;font:800 11px Outfit,sans-serif;letter-spacing:3px;color:#77965d}
+.section-title{text-align:center;font:800 clamp(30px,4vw,46px)/1.15 Outfit,sans-serif;color:var(--forest);margin:13px 0 25px}
+.mission-quote{max-width:920px;margin:auto;text-align:center;font-size:clamp(23px,3vw,34px);line-height:1.65;color:#304b38}
+.mission-quote strong{color:#477c43}
+.connect{background:linear-gradient(135deg,#eaf1e4,#f8faf5)}
+.social-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin-top:38px}
+.social-card{background:#fff;border:1px solid #dce7d8;border-radius:15px;padding:22px 17px;display:flex;align-items:center;gap:13px;box-shadow:0 9px 24px #173b2410;transition:.2s}
+.social-card:hover{transform:translateY(-5px);box-shadow:0 16px 32px #173b2420}
+.social-icon{width:44px;height:44px;flex:none;border-radius:12px;background:#edf4e9;display:grid;place-items:center;font:900 22px Outfit,sans-serif;color:var(--forest)}
+.social-card b{display:block;font:800 14px Outfit,sans-serif;color:var(--forest)}.social-card small{font-size:12px;color:#748176}
+.contact{padding:80px 0;background:#fff}
+.contact-panel{position:relative;overflow:hidden;border-radius:23px;padding:48px;background:linear-gradient(110deg,#102f22,#245b3b);display:flex;align-items:center;justify-content:space-between;gap:25px;color:#fff;box-shadow:0 20px 45px #163d281c}
+.contact-panel:after{content:"";position:absolute;width:300px;height:300px;border:1px solid #ffffff20;border-radius:50%;right:20%;top:-210px;box-shadow:0 0 0 35px #ffffff08,0 0 0 70px #ffffff06}
+.contact-panel h2{font:800 clamp(28px,4vw,42px) Outfit,sans-serif;margin:0 0 10px}.contact-panel p{font-size:18px;color:#dce8d8;margin:0}.contact-panel .btn{position:relative;z-index:2;white-space:nowrap}
+footer{padding:25px 0;background:#0b2419;color:#b8c9b8;font:11px Outfit,sans-serif;letter-spacing:1px}.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:850px){.hero{min-height:720px}.navlinks a:not(.navbtn){display:none}.social-grid{grid-template-columns:1fr 1fr}.hero:after{background:linear-gradient(90deg,rgba(5,24,15,.9),rgba(8,36,22,.55)),linear-gradient(0deg,rgba(5,20,12,.45),transparent)}}
+@media(max-width:540px){.nav{height:72px}.brand{font-size:12px;letter-spacing:.5px}.brand img{width:46px;height:46px}.navbtn{padding:10px 12px;font-size:11px}.hero{min-height:700px}.hero-content{padding-top:135px}.hero-photo{object-position:62% center}h1{font-size:52px;letter-spacing:-2px}.mission{font-size:23px}.hero-stamp{display:none}.stats{padding:20px 0}.stat{padding:17px 6px}.stat .label{font-size:9px;letter-spacing:.8px}.section{padding:65px 0}.social-grid{grid-template-columns:1fr}.contact-panel{padding:30px 24px;display:block}.contact-panel .btn{margin-top:23px}.foot{display:block}.foot span{display:block;margin:5px 0}}
 </style>
 </head>
 <body>
 <header><div class="wrap nav">
-<a class="brand" href="#home"><span class="mark">જ</span><span>JAYESH KHEDUT MITRA</span></a>
-<button class="menu" aria-label="Open menu" onclick="document.querySelector('.navlinks').classList.toggle('open')">☰</button>
-<nav class="navlinks"><a href="#home">Home</a><a href="#about">About</a><a href="#content">What I Share</a><a href="#social">Social Media</a><a href="#contact">Contact</a></nav>
+<a class="brand" href="#home"><img src="logo.png" alt="Jayesh Khedut Mitra logo"><span>JAYESH KHEDUT MITRA</span></a>
+<nav class="navlinks"><a href="#mission">OUR MISSION</a><a href="#community">COMMUNITY</a><a class="navbtn" href="https://wa.me/?text=Namaste%20Jayesh%2C%20business%20enquiry%20mate%20contact%20karvo%20chhe." target="_blank" rel="noopener">BUSINESS DM ↗</a></nav>
 </div></header>
 <main>
-<section class="hero" id="home"><div class="wrap hero-grid">
-<div><span class="eyebrow">Agriculture • Education • Digital Creator</span>
-<h1>JAYESH<br><span>KHEDUT MITRA</span></h1>
-<p class="lead">ખેડૂતો સુધી ખેતીની ઉપયોગી, સરળ અને વિશ્વસનીય માહિતી પહોંચાડવાનો એક પ્રયાસ.</p>
-<div class="actions"><a class="btn primary" href="#social">Follow My Journey ↗</a><a class="btn secondary" href="#about">મારા વિશે જાણો</a></div>
-</div>
-<div class="hero-card"><div class="hero-art"><div class="sun"></div><div class="field"></div><div class="plant">🌱</div></div><h3>ખેતીનું જ્ઞાન, ખેડૂતના નામે</h3><p>Practical Agriculture Information for Every Farmer</p></div>
+<section class="hero" id="home">
+<img class="hero-photo" src="https://www.deere.co.in/assets/images/region-1/products/tractors/John%20Deere%20India_D%20Series%20Tractor.jpg" alt="Farmer driving a modern tractor in a green agricultural field">
+<div class="wrap"><div class="hero-content">
+<div class="eyebrow">FUTURE AGRICULTURIST</div>
+<h1>JAYESH<span>KHEDUT MITRA</span></h1>
+<p class="mission">આપણો હેતુ ખેડૂતોને કંઈક નવી માહિતી આપવી અને ખેતીને <strong>business</strong> બનાવવાનો 💪.</p>
+<div class="subline">AGRICULTURE · INNOVATION · FARMER EMPOWERMENT</div>
+<div class="actions"><a class="btn btn-gold" href="#community">FOLLOW & CONNECT ↗</a><a class="btn btn-glass" href="https://wa.me/?text=Namaste%20Jayesh%2C%20business%20enquiry%20mate%20contact%20karvo%20chhe." target="_blank" rel="noopener">WHATSAPP BUSINESS DM</a></div>
+</div></div><div class="hero-stamp">GROW WITH KNOWLEDGE · GROW WITH FARMING</div>
+</section>
+<section class="stats" aria-label="Social media audience">
+<div class="wrap stats-grid">
+<div class="stat"><div class="number">10K+</div><div class="label">INSTAGRAM FOLLOWERS</div></div>
+<div class="stat"><div class="number">20K+</div><div class="label">FACEBOOK FOLLOWERS</div></div>
+<div class="stat"><div class="number">1K+</div><div class="label">YOUTUBE SUBSCRIBERS</div></div>
 </div></section>
-<section id="about"><div class="wrap about-grid">
-<div class="about-visual">🌾</div><div class="about-copy"><span class="kicker">About Me</span><h3>નમસ્કાર! હું જયેશ.</h3>
-<p>હું Jayesh Khedut Mitra — Agriculture Content Creator અને Social Media Influencer છું. મારો હેતુ ખેડૂતો અને ખેતીમાં રસ ધરાવતા મિત્રો સુધી ખેતીવાડીની નવી માહિતી, વૈજ્ઞાનિક પદ્ધતિઓ અને ઉપયોગી માર્ગદર્શન સરળ ભાષામાં પહોંચાડવાનો છે.</p>
-<p>ખેતીને વધુ જ્ઞાનસભર, આધુનિક અને વ્યવસાયલક્ષી બનાવવાની દિશામાં આ એક નાનો પ્રયાસ છે.</p>
-<div class="pill-row"><span class="pill">Agriculture Education</span><span class="pill">Farmer Awareness</span><span class="pill">Modern Farming</span><span class="pill">Gujarat</span></div>
-</div></div></section>
-<section id="content"><div class="wrap"><div class="section-head"><span class="kicker">What I Share</span><h2>ખેડૂતો માટે ઉપયોગી માહિતી</h2><p>ખેતીના મહત્વના વિષયો સરળ અને સમજાય તેવી ભાષામાં.</p></div>
-<div class="cards">
-<div class="info-card"><div class="info-icon">🌱</div><h3>ખેતીની નવી ટેકનોલોજી</h3><p>આધુનિક ખેતી પદ્ધતિઓ, પાક સંભાળ અને નવીન ટેકનોલોજી.</p></div>
-<div class="info-card"><div class="info-icon">🧪</div><h3>ખાતર અને પાક પોષણ</h3><p>ખાતર, બાયો ફર્ટિલાઇઝર અને પાક પોષણ વિશે સરળ માહિતી.</p></div>
-<div class="info-card"><div class="info-icon">🏛️</div><h3>સરકારી યોજનાઓ</h3><p>ખેડૂતો માટેની યોજનાઓ, સહાય અને અરજી પ્રક્રિયાની માહિતી.</p></div>
-<div class="info-card"><div class="info-icon">🦠</div><h3>રોગ અને જીવાત વ્યવસ્થાપન</h3><p>પાકમાં આવતા રોગો અને જીવાત વિશે જાગૃતિ તથા માર્ગદર્શન.</p></div>
-<div class="info-card"><div class="info-icon">📚</div><h3>કૃષિ શિક્ષણ</h3><p>વિદ્યાર્થીઓ અને ખેતીપ્રેમીઓ માટે કૃષિ સંબંધિત શૈક્ષણિક માહિતી.</p></div>
-<div class="info-card"><div class="info-icon">🚜</div><h3>ખેડૂત માર્ગદર્શન</h3><p>ખેડૂતોના પ્રશ્નો અને વ્યવહારુ ખેતીલક્ષી માહિતી.</p></div>
-</div></div></section>
-<section class="social" id="social"><div class="wrap"><div class="section-head"><span class="kicker">Connect With Me</span><h2>મારા Social Media Platforms</h2><p>નવી માહિતી અને વીડિયો માટે મને અહીં Follow કરો.</p></div>
+<section class="section mission-section" id="mission"><div class="wrap">
+<div class="section-kicker">THE PURPOSE BEHIND THE BRAND</div>
+<h2 class="section-title">ખેડૂત સાથે, ખેતીના વિકાસ માટે</h2>
+<p class="mission-quote">આપણો હેતુ ખેડૂતોને કંઈક નવી માહિતી આપવી અને ખેતીને <strong>business</strong> બનાવવાનો 💪.</p>
+</div></section>
+<section class="section connect" id="community"><div class="wrap">
+<div class="section-kicker">JOIN THE COMMUNITY</div><h2 class="section-title">Connect With Jayesh</h2>
 <div class="social-grid">
-<a class="social-card" href="https://youtube.com/@jayesh_khedut_mitra?si=5Xyy1yupZ2ffs1bj" target="_blank" rel="noopener"><span class="social-icon">▶</span><span><strong>YouTube</strong><small>Watch my videos</small></span></a>
-<a class="social-card" href="https://www.instagram.com/jayesh_khedut_mitra?gwpx=MTNkYjVpZzVyY2V6eg==" target="_blank" rel="noopener"><span class="social-icon">◎</span><span><strong>Instagram</strong><small>Follow for updates</small></span></a>
-<a class="social-card" href="https://www.facebook.com/share/1Ftwyg4b6K/" target="_blank" rel="noopener"><span class="social-icon">f</span><span><strong>Facebook</strong><small>Connect with me</small></span></a>
-<a class="social-card" href="https://chat.whatsapp.com/H9JXiOYLF7bJxXElRe0Uvp?s=cl&p=a&mlu=4&ilr=4&iam=2" target="_blank" rel="noopener"><span class="social-icon">☏</span><span><strong>WhatsApp Group</strong><small>Join our community</small></span></a>
+<a class="social-card" href="https://youtube.com/@jayesh_khedut_mitra?si=5Xyy1yupZ2ffs1bj" target="_blank" rel="noopener"><span class="social-icon">▶</span><span><b>YouTube</b><small>Videos & updates</small></span></a>
+<a class="social-card" href="https://www.instagram.com/jayesh_khedut_mitra?gwpx=MTNkYjVpZzVyY2V6eg==" target="_blank" rel="noopener"><span class="social-icon">◎</span><span><b>Instagram</b><small>Follow the journey</small></span></a>
+<a class="social-card" href="https://www.facebook.com/share/1Ftwyg4b6K/" target="_blank" rel="noopener"><span class="social-icon">f</span><span><b>Facebook</b><small>Connect with us</small></span></a>
+<a class="social-card" href="https://chat.whatsapp.com/H9JXiOYLF7bJxXElRe0Uvp?s=cl&p=a&mlu=4&ilr=4&iam=2" target="_blank" rel="noopener"><span class="social-icon">◉</span><span><b>WhatsApp Group</b><small>Join our farmer community</small></span></a>
 </div></div></section>
-<section id="contact"><div class="wrap"><div class="contact-box"><div><h2>ચાલો, જોડાઈએ!</h2><p>ખેતીની માહિતી, સહયોગ અથવા Business Enquiry માટે WhatsApp પર સંપર્ક કરો.</p></div><a class="btn" href="https://wa.me/?text=નમસ્તે%20જયેશજી,%20મારે%20તમારો%20સંપર્ક%20કરવો%20છે." target="_blank" rel="noopener">WhatsApp પર સંપર્ક કરો ↗</a></div></div></section>
+<section class="contact"><div class="wrap"><div class="contact-panel">
+<div><div class="section-kicker" style="color:#d9bd69;text-align:left">BUSINESS & COLLABORATION</div><h2>Let’s Grow Together</h2><p>Business, promotion અથવા collaboration માટે WhatsApp પર DM કરો.</p></div>
+<a class="btn btn-gold" href="https://wa.me/?text=Namaste%20Jayesh%2C%20business%20enquiry%20mate%20contact%20karvo%20chhe." target="_blank" rel="noopener">WHATSAPP DM ↗</a>
+</div></div></section>
 </main>
-<footer><div class="wrap foot"><span>© <span id="year"></span> JAYESH KHEDUT MITRA. All rights reserved.</span><span>ખેડૂતનું જ્ઞાન • ખેતીનું સન્માન</span></div></footer>
-<script>document.getElementById('year').textContent=new Date().getFullYear();document.querySelectorAll('.navlinks a').forEach(a=>a.addEventListener('click',()=>document.querySelector('.navlinks').classList.remove('open')));</script>
+<footer><div class="wrap foot"><span>© 2026 JAYESH KHEDUT MITRA</span><span>FUTURE AGRICULTURIST · GUJARAT, INDIA</span></div></footer>
 </body></html>
